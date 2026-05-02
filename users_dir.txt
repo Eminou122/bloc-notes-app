@@ -1,0 +1,11 @@
+ Volume in drive C has no label.
+ Volume Serial Number is 6288-2FEA
+
+ Directory of C:\Users
+
+01/19/2026  10:13 AM    <DIR>                       .
+04/21/2026  08:02 PM    <DIR>          EMINOU~1     Eminou Habiboullah
+11/26/2025  03:15 PM    <DIR>                       hp
+08/05/2025  07:33 AM    <DIR>                       Public
+               0 File(s)              0 bytes
+               4 Dir(s)  433,652,047,872 bytes free

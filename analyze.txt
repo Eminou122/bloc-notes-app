@@ -1,0 +1,21 @@
+Analyzing bloc_notes_app...                                     
+
+  error - The getter 'titre' isn't defined for the type 'Note' - lib\pages\create_page.dart:32:44 - undefined_getter
+  error - The getter 'contenu' isn't defined for the type 'Note' - lib\pages\create_page.dart:33:46 - undefined_getter
+  error - The getter 'couleur' isn't defined for the type 'Note' - lib\pages\create_page.dart:34:37 - undefined_getter
+  error - The named parameter 'content' is required, but there's no corresponding argument - lib\pages\create_page.dart:66:18 - missing_required_argument
+  error - The named parameter 'createdAt' is required, but there's no corresponding argument - lib\pages\create_page.dart:66:18 - missing_required_argument
+  error - The named parameter 'title' is required, but there's no corresponding argument - lib\pages\create_page.dart:66:18 - missing_required_argument
+  error - The named parameter 'titre' isn't defined - lib\pages\create_page.dart:68:7 - undefined_named_parameter
+  error - The named parameter 'contenu' isn't defined - lib\pages\create_page.dart:69:7 - undefined_named_parameter
+  error - The named parameter 'couleur' isn't defined - lib\pages\create_page.dart:70:7 - undefined_named_parameter
+  error - The named parameter 'dateCreation' isn't defined - lib\pages\create_page.dart:71:7 - undefined_named_parameter
+  error - The getter 'dateCreation' isn't defined for the type 'Note' - lib\pages\create_page.dart:71:46 - undefined_getter
+  error - The named parameter 'dateModification' isn't defined - lib\pages\create_page.dart:72:7 - undefined_named_parameter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\create_page.dart:108:34 - deprecated_member_use
+  error - The getter 'couleur' isn't defined for the type 'Note' - lib\pages\detail_page.dart:85:51 - undefined_getter
+  error - The getter 'titre' isn't defined for the type 'Note' - lib\pages\detail_page.dart:127:38 - undefined_getter
+  error - The getter 'dateCreation' isn't defined for the type 'Note' - lib\pages\detail_page.dart:141:54 - undefined_getter
+  error - The getter 'contenu' isn't defined for the type 'Note' - lib\pages\detail_page.dart:152:38 - undefined_getter
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+

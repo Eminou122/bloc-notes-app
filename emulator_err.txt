@@ -1,0 +1,8 @@
+INFO         | Android emulator version 36.2.12.0 (build_id 14214601) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+INFO         | AVD Pixel_4 has path C:\Users\Eminou Habiboullah\.android\avd\..\avd\Pixel_4.avd
+INFO         | trying to check whether C:\Android\Sdk is a valid sdk root
+WARNING      | C:\Android\Sdk\system-images\android-36\google_apis_playstore\x86_64\ is not a valid directory.
+WARNING      | emulator has searched the above paths but found no valid sdk root directory.
+FATAL        | Broken AVD system path. Check your ANDROID_SDK_ROOT value [C:\Android\Sdk]!
+
